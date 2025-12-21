@@ -46,15 +46,18 @@ $$
 
 Then to obtain the component specifications I just need to balance the equation. Nothing too hard when you can choose yourself the variables !
 
-Here I chose the capacitor : **C = 47 \microF**
+Here I chose the capacitor : **C = 47 \mu F**
 
 Now to solve for R :
 
 $$
-R = \frac{1}{2C * ln(2)} = 72 135 k \Omega
+R = \frac{1}{2C * ln(2)} = 19 k \Omega
 $$
 
 Of course such a resistor doesn't exist but since resistor can add up if wired in series so therefore any combination of resistor adding up to such a value is good to go !
+
+<img width="1237" height="748" alt="image" src="https://github.com/user-attachments/assets/1ed9c6e3-1c19-4dfd-bb11-7ae2a0a3523c" />
+
 
 ## A quick word on logic gates :
 In this project I chose to use logic gates as I am working on 6 bit adder and having to draw each transistor in a single adder for each "XOR" and each "AND" and each "NOT" gates was unsustainable, added lots of unnecessary complexity, and would have been fastly unreadable.
