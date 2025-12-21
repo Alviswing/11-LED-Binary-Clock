@@ -46,7 +46,7 @@ $$
 
 Then to obtain the component specifications I just need to balance the equation. Nothing too hard when you can choose yourself the variables !
 
-Here I chose the capacitor : **C = 10 nF**
+Here I chose the capacitor : **C = 47 \microF**
 
 Now to solve for R :
 
