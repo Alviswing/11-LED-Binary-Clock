@@ -69,7 +69,7 @@ Just know I deemed it unfeasable to work with all the individual transistor and 
 ## A six bit adder ?
 I know 6 bits may seems a little short compared to the 17 LED of the whole clock however the logic really isn't far fetched.
 
-[Add here the 6 bit adder]
+<img width="2160" height="6862" alt="image" src="https://github.com/user-attachments/assets/2593af89-7aff-46e4-b3ac-692aabbb4829" />
 
 Yes it is simply 6 basic half adder. No need to add unnecessary complexity where it isn't needed :)
 
@@ -79,8 +79,18 @@ I chose 6 bit as it is the smallest number of bits capable to reach 60.
 
 I am using it to count both seconds and minutes !
 
-To count hours since we only need to go up to 12 hours I'll use a smaller 4 bit adder :
-
-[Add here the 4 bit adder]
+To count hours since we only need to go up to 12 hours I'll use a smaller 4 bit adder !
 
 Please note a 5 bit adder would have been around the same however I chose to stop counting at 12 hours and use a AM/PM LED and not 24 hours.
+
+## Turning the adder into a counter
+
+In order to turn the previous adder to a counter we need some kind of memory.
+
+I chose to look into flip flop D wired to each adder output and to the clock signal.
+
+<img width="607" height="235" alt="image" src="https://github.com/user-attachments/assets/13fc3f3b-cc3d-43ac-ade1-84b9a6a3091f" />
+
+To be sure that the signal received is clear and that the value put in memory is the one after the adder conducted its addition we can delay the clock signal with a RC montage.
+
+Such a montage turn the adder into a counter by feeding the output of the D flip-flop back into the adder.
